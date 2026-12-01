@@ -25,41 +25,7 @@ main {max-width:none;padding:0;margin:0;}
 
 html.js:not(.opened){overflow:hidden} html:not(.js){overflow:auto}
 </style><style>
-/* Full-viewport floral pages, with a continuous reversible scroll dissolve. */
-html {scroll-behavior:auto;scroll-snap-type:y mandatory;}
-body {background:#f7f7f5;}
-main {width:100%;max-width:none;isolation:isolate;}
-.screen {height:100vh;height:100dvh;padding:0;overflow:visible;position:relative;display:grid;place-items:center;}
-.screen .page,.cover .page {width:min(100%,calc(100dvh * .90),760px);height:100vh;height:100dvh;aspect-ratio:auto;max-width:none;margin:0;box-shadow:none;container-type:size;}
-.cover {padding:0;background:#f7f7f5;overflow:hidden;}
-.page {--u:min(1cqw,.76cqh);}
-.content {width:67%;font-size:calc(4.1 * var(--u));line-height:1.15;max-height:80%;}
-.quote {font-size:calc(4.05 * var(--u));line-height:1.2;margin:0 0 calc(1.2 * var(--u));}
-.ref {font-size:calc(3.5 * var(--u));margin:0 0 calc(3 * var(--u));}
-.small {font-size:calc(3.65 * var(--u));}
-.parents {font-size:calc(3.85 * var(--u));line-height:1.17;margin:calc(1.5 * var(--u)) 0;}
-.names {font-size:calc(8.3 * var(--u));line-height:1.08;margin:calc(2 * var(--u)) 0;}
-.amp {font-size:calc(5.5 * var(--u));}
-.heading {font-size:calc(9 * var(--u));margin-bottom:calc(2.5 * var(--u));}
-.invite,.bishop {font-size:calc(4.1 * var(--u));line-height:1.15;}
-.rule {margin:calc(2.3 * var(--u)) auto;}
-.event {margin:calc(2 * var(--u)) 0;}
-.event h2 {font-size:calc(6.8 * var(--u));}
-.time {font-size:calc(5 * var(--u));}
-.map {font-size:calc(3.65 * var(--u));padding:calc(1.2 * var(--u)) calc(3 * var(--u));margin:calc(1.7 * var(--u)) 0;}
-.cover .names {font-size:calc(9.5 * var(--u));}
-.cover .date {font-size:calc(5 * var(--u));}
-.open {font-size:calc(4.8 * var(--u));padding:calc(2.5 * var(--u)) calc(5 * var(--u));}
-.screen-tools {position:relative;left:auto;bottom:auto;transform:none;white-space:normal;margin-top:calc(3 * var(--u));}
-.screen-tools button {font-size:calc(3.6 * var(--u));padding:calc(1 * var(--u)) calc(3 * var(--u));}
-.music {bottom:max(10px,env(safe-area-inset-bottom));right:max(10px,env(safe-area-inset-right));}
-html.dissolve .screen:first-child {position:sticky;top:0;z-index:1;}
-html.dissolve .screen:nth-child(2) {z-index:2;pointer-events:none;}
-html.dissolve .screen:nth-child(2).active {pointer-events:auto;}
-html.dissolve .page.reveal {transition:none;will-change:transform,opacity;}
-@media(max-width:700px) { .screen .page,.cover .page {width:100%;} }
-@media(max-height:480px) and (orientation:landscape) {html{scroll-snap-type:none}.screen{height:auto;min-height:100dvh}.screen .page,.cover .page{height:auto;min-height:100dvh;width:min(100%,540px);aspect-ratio:3/4;container-type:inline-size;--u:1cqw}.cover{overflow:auto}.content{max-height:none}.screen .page{padding:18% 0}.cover .page{padding:16% 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important}}
+html{scroll-behavior:auto;scroll-snap-type:y mandatory;background:#f7f7f5}body{background:#f7f7f5}main{padding:0!important;margin:0;max-width:none;width:100%}.screen{height:auto;min-height:100vh;min-height:100svh;padding:0;overflow:visible;display:flex;justify-content:center;align-items:center;scroll-snap-align:start}.screen .page,.cover .page{width:100%;max-width: min(760px, 84svh);min-height:100vh;min-height:100svh;height:auto;aspect-ratio:auto;margin:0;box-shadow:none;container-type:inline-size;padding: min(18vw, 18svh) 0;flex:none; background-size:100% 100%}.cover{padding:0;background:#f7f7f5}.cover .page{min-height:100vh;min-height:100svh}.content{width:70%;font-size:clamp(15px,4cqw,24px);line-height:1.16}.quote{font-size:clamp(14px,3.9cqw,23px)}.ref,.small{font-size:clamp(13px,3.5cqw,21px)}.parents{font-size:clamp(14px,3.8cqw,23px);line-height:1.18}.names{font-size:clamp(29px,8.1cqw,54px)}.heading{font-size:clamp(30px,8cqw,54px)}.invite,.bishop{font-size:clamp(15px,4cqw,24px)}.map{font-size:clamp(13px,3.3cqw,20px)}.screen-tools{position:static;transform:none;white-space:normal;margin-top:14px}.screen-tools button{font-size:15px}.screen .page.reveal,.motion .reveal,.motion .reveal.visible{opacity:1;transform:none;transition:none}.screen .content{transform-origin:center;will-change:opacity,transform}.music{bottom:max(12px,env(safe-area-inset-bottom));right:max(12px,env(safe-area-inset-right))} @media(max-width:700px){.screen .page,.cover .page{max-width:none;width:100%}} @media(prefers-reduced-motion:reduce){.screen .content{opacity:1!important;transform:none!important}} @media(max-height:480px){html{scroll-snap-type:none}.screen .page,.cover .page{max-width:520px;padding:60px 0}}
 </style></head><body>
 <section class="cover" id="cover"><div class="page"><div class="content"><div class="script names">Joseph Charley</div><div class="script amp">&amp;</div><div class="script names">Ashily Tresa George</div><div class="date">13 January 2027</div><button class="open" id="open">Open Invitation ♡</button></div></div></section>
 <main><section aria-label="Invitation page 1 of 2" class="screen"><article class="page reveal"><div class="content"><p class="quote">“And over all these virtues put on love, which binds them all together in perfect unity.”</p><p class="ref">Colossians 3:14</p><div class="small">Together with their families</div><h1 class="script names">Joseph Charley</h1><div class="parents">Son of Charley T V &amp; Joicy Tharakan<br/><span class="small">Thattil House, Irinjalakuda</span></div><div class="script amp">&amp;</div><h1 class="script names">Ashily Tresa George</h1><div class="parents">Daughter of George Cyriac &amp; Geena Jose<br/><span class="small">Cheradikalayil House, Kuruvilangad</span></div><div class="rule"></div><p class="invite">request the honour of your presence<br/>at the celebration of</p><div class="script heading" style="margin:1cqw 0">Holy Matrimony</div><div class="small">Wednesday, 13 January 2027</div></div></article></section>
@@ -67,18 +33,11 @@ html.dissolve .page.reveal {transition:none;will-change:transform,opacity;}
 let audioAvailable=false, opened=false;
 function play(){audio.muted=false;audio.volume=.85;const p=audio.play();if(p)p.catch(()=>{musicStatus.hidden=false;musicStatus.textContent='Tap the music icon to retry.';});}
 audio.addEventListener('canplay',()=>{audioAvailable=true;if(opened)music.hidden=false;});
-document.getElementById('open').onclick=()=>{opened=true;document.documentElement.classList.add("opened");document.getElementById('cover').classList.add('closed');window.scrollTo(0,0);music.hidden=false;play();document.querySelector('.reveal').classList.add('visible');};
+document.getElementById('open').onclick=()=>{opened=true;document.documentElement.classList.add("opened");document.getElementById('cover').classList.add('closed');window.scrollTo({top:0,behavior:'instant'});music.hidden=false;play();document.querySelector('.reveal').classList.add('visible');};
 music.onclick=()=>audio.paused?play():audio.pause();audio.onplaying=()=>{music.textContent='Ⅱ';musicStatus.hidden=true;music.setAttribute('aria-label','Pause music')};audio.onpause=()=>{music.textContent='♫';music.setAttribute('aria-label','Play music')};audio.onerror=()=>{music.hidden=false;musicStatus.hidden=false;musicStatus.textContent='Audio unavailable. Try reopening in Safari or Chrome.';};
-const screens=[...document.querySelectorAll('.screen')], cards=screens.map(s=>s.querySelector('.page'));
-const reduce=matchMedia('(prefers-reduced-motion: reduce)'), landscape=matchMedia('(max-height:480px) and (orientation:landscape)');
-let queued=false;
-function render(){queued=false;const enabled=!reduce.matches&&!landscape.matches;document.documentElement.classList.toggle('dissolve',enabled);if(!enabled){cards.forEach(c=>{c.style.opacity='';c.style.transform=''});screens[1].classList.add('active');return;}
-const height=screens[0].offsetHeight||window.innerHeight;const p=Math.max(0,Math.min(1,window.scrollY/height));const t=p*p*(3-2*p);
-cards[0].style.opacity=String(1-t);cards[0].style.transform=`scale(${1-.055*t})`;
-cards[1].style.opacity=String(t);cards[1].style.transform=`translateY(${-(1-p)*height}px) scale(${.94+.06*t})`;
-screens[1].classList.toggle('active',p>.5);cards[0].style.pointerEvents=p>.5?'none':'';
-}
-function schedule(){if(!queued){queued=true;requestAnimationFrame(render)}}
-window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule);document.getElementById('open').addEventListener('click',schedule);render();
+const sections=Array.from(document.querySelectorAll('.screen'));let pending=false;
+function paint(){pending=false;if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const h=window.innerHeight;for(const section of sections){const r=section.getBoundingClientRect();const distance=Math.min(1,Math.abs(r.top)/Math.max(1,h));const content=section.querySelector('.content');content.style.opacity=String(1-.40*distance);content.style.transform='scale('+(1-.07*distance)+')';}}
+function queuePaint(){if(!pending){pending=true;requestAnimationFrame(paint)}}
+window.addEventListener('scroll',queuePaint,{passive:true});window.addEventListener('resize',queuePaint);document.getElementById('open').addEventListener('click',queuePaint);queuePaint();
 document.getElementById('share').onclick=async()=>{if(!/^https?:$/.test(location.protocol)){statusEl.textContent='Publish the website first to share its link.';return}try{if(navigator.share)await navigator.share({title:'Joseph & Ashily | Wedding Invitation',url:location.href});else{await navigator.clipboard.writeText(location.href);statusEl.textContent='Link copied.'}}catch(e){if(e.name!=='AbortError')statusEl.textContent='Copy the website address to share.'}};
 </script></body></html>
